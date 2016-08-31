@@ -15,16 +15,23 @@ And the [input file](https://github.com/mansueli/SLABot/tree/master/input%20exam
 * PS: Don't forget to change the date on the cell B2, as this project relies on that to track.
 * PS2: We track everything in PST time if you need to change that it should be easy peasy.   
 
+
+## LIVE DEMOS 
+
+[Windows]()
+
+[MacOS]()
+
 LICENSE
 -----
 
-This project is itself licensed with the very fun and Commercial friendly licence Apache 2.0 check the [licence file](https://github.com/mansueli/SLABot/blob/master/LICENSE) for more info. If you, for any reason, need this to be licensed under something else please contact me. 
+This project is itself licensed with the very fun and Commercial friendly license Apache 2.0 check the [license file](https://github.com/mansueli/SLABot/blob/master/LICENSE) for more info. If you, for any reason, need this to be licensed under something else please contact me. 
 
 **NOTE** 
-This project relies on cURL binaries through Command line communication which is licensed under an [MIT/X derivate licence](https://curl.haxx.se/docs/copyright.html). 
+This project relies on cURL binaries through Command line communication which is licensed under an [MIT/X derivate license](https://curl.haxx.se/docs/copyright.html). 
 
 
-Releases
+RELEASE
 -----
 We are currently on 1.0.6-beta, please help to try and send us your feedback :)
 
