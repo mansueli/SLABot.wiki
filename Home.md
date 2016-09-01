@@ -31,7 +31,7 @@ We are currently on 1.0.6-beta, please help to try and send us your feedback :)
 
 #### Recommended releases
 
-[Windows x64 with libCurl Bundled](https://github.com/mansueli/SLABot/releases/download/1.0.6-beta/SLABot.Self-Extracting.v1.0.6-beta.cURL.bundle.exe)
-[Mac OS X (DMG)](https://github.com/mansueli/SLABot/releases/download/1.0.6-beta/SLABot-1.0.6.dmg)
+ - [Windows x64 with libCurl Bundled](https://github.com/mansueli/SLABot/releases/download/1.0.6-beta/SLABot.Self-Extracting.v1.0.6-beta.cURL.bundle.exe)
+ - [Mac OS X (DMG)](https://github.com/mansueli/SLABot/releases/download/1.0.6-beta/SLABot-1.0.6.dmg)
 
 All the release versions can be [found here](https://github.com/mansueli/SLABot/releases). 
