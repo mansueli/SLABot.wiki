@@ -1,4 +1,4 @@
-SLABot
+Service Level Agreement Bot
 =============
 
 This is a small and immature project that tracks the oldest new issue in a **Shared HelpShift Queue.**
