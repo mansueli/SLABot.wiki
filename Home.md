@@ -13,10 +13,9 @@ Both are described on this wiki and there is also examples of files that we use 
 
 ### LIVE DEMOS 
 
-[Windows]()
+[Windows](https://www.youtube.com/watch?v=tWdulE3CIoM)
 
-[MacOS]()
-
+[MacOS](https://www.youtube.com/watch?v=wDOesUCW-00) 
 LICENSE
 -----
 
